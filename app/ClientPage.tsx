@@ -598,8 +598,8 @@ export default function ClientPage() {
             "@type": "Church",
             name: "Igreja Evangélica Novo Dia Porto",
             alternateName: "Igreja Evangélica no Porto",
-            url: "https://www.igrejanovodia.pt",
-            logo: "https://www.igrejanovodia.pt/images/igreja_evangelica_no_porto.jpg",
+            url: "https://igrejaevangelicanoporto.com",
+            logo: "https://igrejaevangelicanoporto.com/images/igreja_evangelica_no_porto.jpg",
             description:
               "Igreja Evangélica no Porto - IND (Igreja Novo Dia) é uma comunidade cristã acolhedora no centro do Porto.",
             address: {

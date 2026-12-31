@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     title: "Igreja Evangélica no Porto | IND - Igreja Evangélica Novo Dia Porto",
     description:
       "Conheça a Igreja Evangélica Novo Dia no centro do Porto. Cultos aos domingos às 10h e sextas às 20:30h.",
-    url: "https://www.igrejanovodia.pt",
+    url: "https://igrejaevangelicanoporto.com",
     siteName: "Igreja Evangélica Novo Dia Porto",
     images: [
       {
-        url: "https://www.igrejanovodia.pt/images/igreja_evangelica_no_porto.jpg",
+        url: "https://igrejaevangelicanoporto.com/images/igreja_evangelica_no_porto.jpg",
         width: 1200,
         height: 630,
         alt: "Igreja Evangélica no Porto - Novo Dia",
@@ -31,10 +31,10 @@ export const metadata: Metadata = {
     title: "Igreja Evangélica no Porto | IND - Igreja Evangélica Novo Dia Porto",
     description:
       "Conheça a Igreja Evangélica Novo Dia no centro do Porto. Cultos aos domingos às 10h e sextas às 20:30h.",
-    images: ["https://www.igrejanovodia.pt/images/igreja_evangelica_no_porto.jpg"],
+    images: ["https://igrejaevangelicanoporto.com/images/igreja_evangelica_no_porto.jpg"],
   },
   alternates: {
-    canonical: "https://www.igrejanovodia.pt",
+    canonical: "https://igrejaevangelicanoporto.com",
   },
     generator: 'v0.dev'
 }
